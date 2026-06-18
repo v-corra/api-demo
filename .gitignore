@@ -1,0 +1,16 @@
+# Variabili d'ambiente e segreti — NON caricare MAI su GitHub
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/

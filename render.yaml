@@ -1,0 +1,14 @@
+# Configurazione per Render (opzionale ma comoda).
+# Se presente, Render la rileva e preimposta il servizio.
+# La DATABASE_URL la inserisci a mano nella dashboard (non qui, è un segreto).
+
+services:
+  - type: web
+    name: api-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false   # 'false' = lo imposti manualmente nella dashboard, non in chiaro qui
